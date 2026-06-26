@@ -1,0 +1,669 @@
+@font-face {
+  font-family: "Netflix Sans";
+  src: url("netflix-sans-core-variable-full.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Netflix Sans Bold";
+  src: url("NetflixSans_W_Bd.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    background-color: #000000;
+    
+}
+#holder {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#home_img_bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+#bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1;
+
+  clip-path: ellipse(140% 100% at 50% -5%);
+}
+
+#shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 60%,
+      rgba(0, 0, 0, 0.5) 0%,
+      rgba(0, 0, 0, 0) 70%
+    ),
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 0.85) 25%,
+      rgba(0, 0, 0, 0.5) 50%,
+      rgba(0, 0, 0, 0) 90%
+    );
+  clip-path: ellipse(140% 100% at 50% -5%);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+#topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  z-index: 2;
+}
+
+#top {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  gap: 1020px;
+  top: -20px;
+  left: 0;
+  z-index: 10;
+}
+#logo {
+  height: auto;
+  z-index: 3;
+}
+
+.sign-in-section {
+  display: inline-block;
+}
+
+#top-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.sign-in-section:nth-child(1) > .language {
+  border: 2px solid #aeaeae;
+  border-radius: 5px;
+  background-color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  color: #ffffff;
+  font-family: "Arial", sans-serif;
+}
+
+.sign-in-section:nth-child(1) > .language:hover {
+  cursor: pointer;
+  background-color: #333333;
+}
+
+.sign-in-section:nth-child(2) > span {
+  background-color: red;
+  padding: 10px 20px;
+  border-color: red;
+  color: #ffffff;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 2px solid red;
+}
+
+.sign-in-section:nth-child(2) > span:hover {
+  cursor: pointer;
+  background-color: #a70404;
+  border-color: #a70404;
+}
+
+#content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#content > h1 {
+  font-family: "Netflix Sans Bold", sans-serif;
+  font-size: 5rem;
+  color: #ffffff;
+  text-shadow: 10px 10px 90px rgba(0, 0, 0, 0.8);
+  display: inline-block;
+  text-align: center;
+  width: 900px;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+#content > p {
+  font-family: "Netflix Sans", sans-serif;
+  font-size: 1.5rem;
+  color: #ffffff;
+
+  display: inline-block;
+  text-align: center;
+}
+#content > p:first-of-type {
+  margin-bottom: 40px;
+  width: 600px;
+  letter-spacing: -1px;
+}
+#content > p:nth-child(3) {
+  width: 800px;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+#email-form {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  height: auto;
+  width: 700px;
+}
+#content > #email-form > input {
+  background-color: #000000;
+  border-color: #000000;
+  padding: 15px 120px 20px 20px;
+  width: 500px;
+  border-radius: 3px;
+}
+
+#content > #email-form > #button {
+  background-color: rgb(217, 22, 22);
+  border-color: rgb(217, 22, 22);
+  width: 270px;
+  border-radius: 3px;
+  text-align: center;
+}
+
+#content > #email-form > #button:hover {
+  background-color: rgb(164, 24, 24);
+  border-color: rgb(164, 24, 24);
+}
+
+#content > #email-form > #button > span {
+  color: #ffffff;
+  font-family: "Netflix Sans", sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 24px;
+}
+
+#content > #email-form > #button > img {
+  transform: translateY(9px) translateX(7px);
+  width: 16px;
+}
+
+#TendingNow {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 110px;
+  position: relative; 
+}
+
+#TendingNow > h2 {
+  font-family: "Netflix Sans Bold", "Helvetica Neue", sans-serif;
+  font-size: 30px;
+  margin-left: 110px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.slider-wrapper {
+  margin-left: 110px;
+  margin-right: 110px;
+  overflow: hidden;
+  position: relative;
+}
+
+#anyContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  overflow: visible;
+  margin: 0;
+  padding-left: 30px;
+}
+
+.movie-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0;
+  width: 220px;
+  overflow: visible;
+}
+
+.movie-card:hover {
+  .movie {
+    width: 180px;
+    height: 257px;
+  }
+  transition-duration: 2.5s;
+}
+
+.topMovies {
+  border-radius: 4px;
+}
+
+.number {
+  font-family: "Netflix Sans Bold", sans-serif;
+  font-size: 7rem;
+  position: absolute;
+  z-index: 2;
+  top: 42%;
+  transform: translateX(-26px);
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.8);
+}
+
+.Nicon {
+  position: absolute;
+  z-index: 2;
+  top: 4%;
+}
+
+#direction {
+  position: absolute;
+  right: 60px; 
+  top: 58%;
+  transform: translateY(-50%); 
+  padding: 60px 5px;
+
+  background-color: rgba(37, 37, 37, 0.477); 
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100; 
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+#direction:hover {
+  background-color: rgba(175, 175, 175, 0.8);
+  transform: translateY(-50%) scale(1.1);
+}
+
+
+#direction svg {
+  width: 24px;
+  height: 24px;
+  color: #fcfcfc; 
+}
+
+#otherContainer {
+  display: flex;
+  gap: 10px;
+  margin-left: 7.5%;
+}
+.box {
+  display: grid;
+  display: inline-block;
+  grid-template-rows: repeat(3, 1fr);
+  background: linear-gradient(
+    129deg,
+    #141526 0%,
+    #232038 35%,
+    #480952 70%,
+    #520918 100%
+  );
+  width: 324px;
+  height: 308.8px;
+  position: relative;
+  border-radius: 10px;
+}
+
+.box > h3 {
+  font-family: "Netflix Sans", Helvetica, sans-serif;
+  font-size: 24px;
+  color: #ffffff;
+  padding-top: 15px;
+  padding-left: 7px;
+  position: absolute;
+  left: 3%;
+}
+
+.box > h3:first-child {
+  width: 190.59px;
+  height: 30.4px;
+}
+
+.box > h3:nth-child(2) {
+  width: 205.8px;
+  height: 91.2px;
+}
+
+.box > h3:nth-child(3) {
+  width: 205.8px;
+  height: 60.8px;
+}
+
+.box > h3:nth-child(4) {
+  width: 205.8px;
+  height: 60.8px;
+}
+.box > p {
+  font-family: "Netflix Sans", Helvetica, sans-serif;
+  font-size: 16px;
+  color: #ffffffb3;
+  width: 205.8px;
+  position: absolute;
+
+  left: 6%;
+}
+
+.box:first-child > p {
+  position: absolute;
+  top: 30%;
+  height: 80px;
+}
+
+.box:nth-child(2) > p {
+  height: 60px;
+  top: 40%;
+}
+
+.box:nth-child(3) > p {
+  height: 80px;
+  top: 30%;
+}
+
+.box:last-child > p {
+  height: 100px;
+  top: 30%;
+}
+
+.box > img {
+  position: absolute;
+  top: 75%;
+  left: 70%;
+}
+
+.box:last-child > img {
+  position: absolute;
+  top: 72%;
+  left: 68%;
+}
+
+
+#question-box {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-rows: max-content;
+  gap: 8px;
+}
+
+.section {
+  border: 3px solid #505050;
+  background-color: #505050;
+  width: 1334px;
+  height: 84px;
+  position: relative;
+    margin-left: 110px;
+  margin-bottom: 10px;
+}
+
+.section:hover{
+    cursor: pointer;
+     background-color: #8f8f8f;
+     border-color: #8f8f8f;
+     transition-duration: 0.5s;
+}
+.section > p {
+  font-family: "Netflix Sans", Helvetica, sans-serif;
+  font-size: 24px;
+  padding: 24px;
+  color: #ffffff;
+}
+
+.section > img {
+  filter: brightness(0) invert(1);
+  position: absolute;
+  top:25%;
+  left:95%;
+}
+
+
+#lastRegister{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+      margin-left: 110px;
+        margin-top: 110px;
+        align-items: center;
+}
+
+#lastRegister > p {
+   
+    font-family: "Netflix Sans", sans-serif;
+  font-size: 1.5rem;
+  color: #ffffff;
+
+  display: inline-block;
+  text-align: center;
+}
+
+  
+#lastRegister > #email-form > input {
+  background-color: transparent;
+  border-color: #afafaf;
+  padding: 15px 120px 20px 20px;
+  width: 500px;
+  border-radius: 3px;
+}
+#lastRegister > #email-form > #button {
+  background-color: rgb(217, 22, 22);
+  border-color: rgb(217, 22, 22);
+  width: 270px;
+  border-radius: 3px;
+  text-align: center;
+}
+
+ #lastRegister > #email-form > #button:hover {
+  background-color: rgb(164, 24, 24);
+  border-color: rgb(164, 24, 24);
+}
+
+
+
+#lastRegister > #email-form > #button > span {
+  color: #ffffff;
+  font-family: "Netflix Sans", sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 24px;
+}
+
+#lastRegister > #email-form > #button > img {
+  transform: translateY(9px) translateX(7px);
+  width: 16px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 110px;
+        margin-top: 110px;
+      
+}
+
+footer > a {
+    width: 169.98px;
+    height: 20px;
+    color: #ffffff;
+    font-family: "Netflix Sans", Helvetica, sans-serif;
+    font-size: 16px;
+
+}
+
+footer > ul > li > a {
+ font-family: "Netflix Sans", Helvetica, sans-serif;
+ width: 28.31px;
+ height: 21px;
+ font-size: 14px;
+ color: #ffffff;
+}
+
+footer > ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    row-gap: 16px;       
+    column-gap: 20px;    
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    width: 1300px;
+    margin-top: 40px;
+}
+
+footer > label:nth-child(3){
+    margin-top: 50px;
+    border: 2px solid #5e5e5e;
+    background-color: transparent;
+    border-radius: 5px;
+    font-family: "Netflix Sans",  Helvetica, sans-serif;
+    padding: 6px;
+    width: 140px;
+    color: #ffffff;
+}
+
+footer > label:nth-child(3) :hover{
+    border-color: #fcfcfc;
+}
+
+footer > label:nth-child(4){
+    margin-top: 50px;
+    font-family: "Netflix Sans",  Helvetica, sans-serif;
+    padding: 6px;
+    width: 340px;
+    color: #ffffff;
+}
+footer > p:nth-child(5){
+    margin-top: 10px;
+    font-family: "Netflix Sans",  Helvetica, sans-serif;
+    padding: 6px;
+    width: 560px;
+    color: #9d9d9d;
+    font-size: 0.9rem;
+}
+
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; 
+}
+
+.modal-content {
+    background-color: #141414;
+    padding: 40px;
+    border-radius: 8px;
+    width: 360px;
+    text-align: center;
+    border: 1px solid #333;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.modal-content h2 {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.modal-content p {
+    color: #a3a3a3;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 12px;
+    background: #333;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.modal-content button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    color: #aaa;
+    cursor: pointer;
+}
+.close-modal:hover { color: white; }
+
+
+.hidden {
+    display: none !important;
+}
+
+#modalTitle{
+    color: #ffffff;
+}
+
+#modalStatus {
+    color: #c6c6c6;
+    font-family: "Netflix Sans", Helvetica, sans-serif;
+}

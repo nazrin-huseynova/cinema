@@ -1,0 +1,32 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="netflix-kids-profiles-centered-right">
+    <g id="back-profile">
+      <rect x="20" y="16" width="28" height="28" rx="6" fill="url(#kids_back_mask)" />
+      <circle cx="31" cy="24" r="2" fill="#4B0B30" />
+      <circle cx="41" cy="24" r="2" fill="#4B0B30" />
+      <path d="M32 32C33.5 33.5 36.5 33.5 38 32" stroke="#4B0B30" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <g id="front-profile">
+      <rect x="34" y="30" width="28" height="28" rx="6" fill="url(#kids_front_mask)" />
+      <circle cx="45" cy="38" r="2" fill="#FFFFFF" />
+      <circle cx="55" cy="38" r="2" fill="#FFFFFF" />
+      <path d="M46 45C48 47.5 52 47.5 54 45" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <defs>
+    <linearGradient id="kids_back_mask" x1="20" y1="16" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA2CD" />
+      <stop offset="60%" stop-color="#F17BB0" />
+      <stop offset="100%" stop-color="#A74482" />
+    </linearGradient>
+
+    <linearGradient id="kids_front_mask" x1="34" y1="30" x2="62" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A25" />
+      <stop offset="35%" stop-color="#E50914" />
+      <stop offset="70%" stop-color="#9C1263" />
+      <stop offset="100%" stop-color="#560C54" />
+    </linearGradient>
+  </defs>
+</svg>

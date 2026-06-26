@@ -1,0 +1,31 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="netflix-download-icon">
+    <path id="Vector_4" opacity="0.5" d="M64.7658 36.195C65.5206 51.5916 53.7908 63.5824 38.5668 62.977C23.3428 62.3722 10.3893 49.4 9.63446 34.0034C8.87954 18.6068 20.6091 6.61594 35.8331 7.22116C51.0571 7.82638 64.0104 20.7984 64.7658 36.195Z" fill="url(#paint3_radial_5179_7940)" />
+
+    <circle cx="36" cy="36" r="22" fill="url(#download_button_gradient)" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.15" />
+
+    <g id="arrow" opacity="0.9">
+      <path d="M36 24V44M36 44L28 36M36 44L44 36" stroke="url(#arrow_gradient)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+
+  <defs>
+    <radialGradient id="paint3_radial_5179_7940" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(35.8331 7.22116) rotate(135) scale(55)">
+      <stop stop-color="#FF7BE5" />
+      <stop offset="0.333333" stop-color="#E50914" />
+      <stop offset="0.666667" stop-color="#7A1D85" />
+      <stop offset="1" stop-color="#420332" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="download_button_gradient" x1="14" y1="14" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFA2CD" />
+      <stop offset="40%" stop-color="#F17BB0" />
+      <stop offset="100%" stop-color="#A74482" />
+    </linearGradient>
+
+    <linearGradient id="arrow_gradient" x1="36" y1="24" x2="36" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E50914" />
+      <stop offset="100%" stop-color="#560C54" />
+    </linearGradient>
+  </defs>
+</svg>

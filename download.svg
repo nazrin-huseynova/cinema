@@ -1,0 +1,31 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="download-netflix-real">
+    <circle cx="36" cy="36" r="26" fill="url(#circle_bg_gradient)"/>
+    
+    <circle cx="36" cy="36" r="26" fill="url(#circle_overlay_gradient)" style="mix-blend-mode: overlay;"/>
+    
+    <path id="arrow_line" d="M36 21.6V45.6M36 45.6L24.6 34.2M36 45.6L47.4 34.2" stroke="url(#arrow_color_gradient)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <path id="arrow_base" d="M24.6 51H47.4" stroke="url(#arrow_color_gradient)" stroke-width="4.8" stroke-linecap="round"/>
+  </g>
+  
+  <defs>
+    <radialGradient id="circle_bg_gradient" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(36 10) rotate(90) scale(52)">
+      <stop offset="0%" stop-color="#FFC5C1"/>
+      <stop offset="35%" stop-color="#FF82A9"/>
+      <stop offset="75%" stop-color="#B131FA"/>
+      <stop offset="100%" stop-color="#4E0C3A"/>
+    </radialGradient>
+
+    <linearGradient id="circle_overlay_gradient" x1="36" y1="10" x2="36" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="arrow_color_gradient" x1="36" y1="21.6" x2="36" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B80410"/>
+      <stop offset="50%" stop-color="#730B43"/>
+      <stop offset="100%" stop-color="#46115C"/>
+    </linearGradient>
+  </defs>
+</svg>
